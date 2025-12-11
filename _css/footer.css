@@ -1,0 +1,32 @@
+:root {
+    --bg: #071127;
+    --muted: #94a3b8;
+    --text: #dbe9ff;
+}
+
+.footer {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+    background: linear-gradient(180deg, rgba(11, 18, 36, 0.95), rgba(7, 13, 28, 0.98));
+    box-shadow: 0 -6px 24px rgba(2, 6, 23, 0.5);
+}
+
+.footer ul {
+    display: flex;
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none
+}
+
+.footer ul li {
+    color: var(--muted);
+    font-size: 13px
+}
